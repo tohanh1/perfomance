@@ -1,13 +1,12 @@
 {
-  "name": "Perfomance Free – KPI thu hồi",
-  "short_name": "Perfomance",
-  "description": "Theo dõi thu COF, NON và hồ sơ NTU miễn phí",
+  "name": "HANT – Thu hồi KPI",
+  "short_name": "HANT",
   "lang": "vi",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#C99A25",
   "background_color": "#F7F7F5",
+  "theme_color": "#C99A25",
   "icons": [
     {
       "src": "icon.svg",
